@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>Fumitsuki 月牙</title>
+  <path fill="#302453" d="M2 0h12v1h1v1h1v12h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1z"/>
+  <path fill="#ffad9b" d="M8 2h2v1h2v1h1v2h1v4h-1v2h-1v1h-2v1H6v-1H4v-1H3v-1H2V9h1v1h2v1h3v-1h2V9h1V5h-1V4H9V3H8z"/>
+  <path fill="#ffdb93" d="M8 2h2v1h2v2h1v4h-1v2h-2v1H8v1H5v-1H4v-1H3v-1h2v1h3v-1h2V9h1V5h-1V4H9V3H8z"/>
+  <path fill="#fff1bf" d="M2 9h1v1h2v1h3v-1h2V9h1V6h1v4h-1v1h-1v1H5v-1H3v-1H2z"/>
+</svg>
